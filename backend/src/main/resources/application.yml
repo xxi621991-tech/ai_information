@@ -1,0 +1,74 @@
+# 后端的运行配置。
+# ${变量:默认值} 表示优先读环境变量，未设置时使用默认值。
+# 应用密钥和密码从环境取得。
+server:
+  port: ${PORT:8080}
+
+spring:
+  # 本地默认使用 H2 文件数据库，重启之后数据仍在。
+  # 下方 mysql 配置需要显式启用对应 profile。
+  datasource:
+    url: ${DB_URL:jdbc:h2:file:./data/ai_events;MODE=MySQL;DB_CLOSE_ON_EXIT=FALSE}
+    username: ${DB_USERNAME:sa}
+    password: ${DB_PASSWORD:}
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  h2:
+    console:
+      enabled: false
+
+app:
+  # 这里配置签名密钥来源和令牌有效期。
+  # 86400000 毫秒等于一天。
+  jwt:
+    secret: ${APP_JWT_SECRET}
+    expiration-ms: 86400000
+  cors:
+    allowed-origins: ${APP_CORS_ORIGINS:http://localhost:5173,http://127.0.0.1:5173}
+  admin:
+    email: ${ADMIN_EMAIL:}
+    password: ${ADMIN_PASSWORD:}
+  # 结构化提取子进程配置。
+  # 默认跟采集共用 Python，独立配置脚本、超时和自动运行开关。
+  extraction:
+    python: ${APP_EXTRACTION_PYTHON:${app.collector.python}}
+    script: ${APP_EXTRACTION_SCRIPT:../collector/extract_structure.py}
+    timeout-seconds: ${APP_EXTRACTION_TIMEOUT_SECONDS:120}
+    auto-enabled: ${APP_EXTRACTION_AUTO_ENABLED:true}
+  # 本地聚类子进程配置。
+  # 语义模型目录用于加载已准备好的模型文件。
+  semantic:
+    python: ${APP_SEMANTIC_PYTHON:${app.collector.python}}
+    script: ${APP_SEMANTIC_SCRIPT:../collector/semantic_cluster.py}
+    model-dir: ${APP_SEMANTIC_MODEL_DIR:./data/semantic-model}
+    timeout-seconds: ${APP_SEMANTIC_TIMEOUT_SECONDS:120}
+    auto-enabled: ${APP_SEMANTIC_AUTO_ENABLED:true}
+  # 采集脚本与调度配置。
+  # 首次延迟和执行间隔单位都是毫秒，条数上限按来源分别计算。
+  collector:
+    python: ${APP_COLLECTOR_PYTHON:../collector/.venv/Scripts/python.exe}
+    script: ${APP_COLLECTOR_SCRIPT:../collector/collect.py}
+    timeout-seconds: ${APP_COLLECTOR_TIMEOUT_SECONDS:240}
+    schedule-enabled: ${APP_COLLECTOR_SCHEDULE_ENABLED:true}
+    # 低内存启动器启用它时，后端只补采一轮，等待后处理完成后关闭。
+    run-once-and-exit: ${APP_COLLECTOR_RUN_ONCE_AND_EXIT:false}
+    default-limit: ${APP_COLLECTOR_LIMIT:4}
+    initial-delay-ms: ${APP_COLLECTOR_INITIAL_DELAY_MS:60000}
+    interval-ms: ${APP_COLLECTOR_INTERVAL_MS:3600000}
+
+---
+spring:
+  config:
+    activate:
+      on-profile: mysql
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/ai_events?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai}
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+
+

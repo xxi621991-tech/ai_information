@@ -1,0 +1,584 @@
+{
+  "schemaVersion": 1,
+  "extractorVersion": "rules-v1",
+  "method": "RULES",
+  "offsetUnit": "UNICODE_CODE_POINT",
+  "results": [
+    {
+      "articleId": 201,
+      "inputHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "status": "EXTRACTED",
+      "truncated": false,
+      "organizations": [
+        {
+          "value": "OpenAI",
+          "normalizedValue": "OpenAI",
+          "modality": "PLANNED",
+          "evidence": {
+            "field": "title",
+            "start": 1,
+            "end": 7,
+            "quote": "OpenAI"
+          }
+        }
+      ],
+      "products": [
+        {
+          "value": "GPT-4o mini",
+          "normalizedValue": null,
+          "modality": "PLANNED",
+          "evidence": {
+            "field": "title",
+            "start": 22,
+            "end": 33,
+            "quote": "GPT-4o mini"
+          },
+          "attributes": {
+            "family": "GPT",
+            "version": "4o",
+            "variant": "mini"
+          }
+        }
+      ],
+      "eventTypes": [
+        {
+          "value": "MODEL_RELEASE",
+          "normalizedValue": null,
+          "modality": "PLANNED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 34,
+            "quote": "🤖OpenAI计划于2027年1月14日发布GPT-4o mini。"
+          }
+        }
+      ],
+      "eventTimes": [
+        {
+          "value": "2027年1月14日",
+          "normalizedValue": "2027-01-14",
+          "modality": "PLANNED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 34,
+            "quote": "🤖OpenAI计划于2027年1月14日发布GPT-4o mini。"
+          }
+        }
+      ],
+      "keyFacts": [
+        {
+          "value": "🤖OpenAI计划于2027年1月14日发布GPT-4o mini。",
+          "normalizedValue": null,
+          "modality": "PLANNED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 34,
+            "quote": "🤖OpenAI计划于2027年1月14日发布GPT-4o mini。"
+          }
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "articleId": 202,
+      "inputHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "status": "EXTRACTED",
+      "truncated": false,
+      "organizations": [
+        {
+          "value": "OpenAI",
+          "normalizedValue": "OpenAI",
+          "modality": "REPORTED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 6,
+            "quote": "OpenAI"
+          }
+        }
+      ],
+      "products": [
+        {
+          "value": "GPT-4o",
+          "normalizedValue": null,
+          "modality": "REPORTED",
+          "evidence": {
+            "field": "title",
+            "start": 16,
+            "end": 22,
+            "quote": "GPT-4o"
+          },
+          "attributes": {
+            "family": "GPT",
+            "version": "4o",
+            "variant": null
+          }
+        }
+      ],
+      "eventTypes": [
+        {
+          "value": "MODEL_RELEASE",
+          "normalizedValue": null,
+          "modality": "REPORTED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 39,
+            "quote": "OpenAI released GPT-4o on May 13, 2024."
+          }
+        }
+      ],
+      "eventTimes": [
+        {
+          "value": "May 13, 2024",
+          "normalizedValue": "2024-05-13",
+          "modality": "REPORTED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 39,
+            "quote": "OpenAI released GPT-4o on May 13, 2024."
+          }
+        }
+      ],
+      "keyFacts": [
+        {
+          "value": "OpenAI released GPT-4o on May 13, 2024.",
+          "normalizedValue": null,
+          "modality": "REPORTED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 39,
+            "quote": "OpenAI released GPT-4o on May 13, 2024."
+          }
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "articleId": 203,
+      "inputHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "status": "EXTRACTED",
+      "truncated": false,
+      "organizations": [
+        {
+          "value": "Google",
+          "normalizedValue": "Google",
+          "modality": "REPORTED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 6,
+            "quote": "Google"
+          }
+        },
+        {
+          "value": "Microsoft",
+          "normalizedValue": "Microsoft",
+          "modality": "REPORTED",
+          "evidence": {
+            "field": "title",
+            "start": 7,
+            "end": 16,
+            "quote": "Microsoft"
+          }
+        }
+      ],
+      "products": [
+        {
+          "value": "Google Cloud",
+          "normalizedValue": null,
+          "modality": "REPORTED",
+          "evidence": {
+            "field": "title",
+            "start": 24,
+            "end": 36,
+            "quote": "Google Cloud"
+          },
+          "attributes": {
+            "family": "Google Cloud",
+            "version": null,
+            "variant": null
+          }
+        }
+      ],
+      "eventTypes": [
+        {
+          "value": "PARTNERSHIP",
+          "normalizedValue": null,
+          "modality": "REPORTED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 43,
+            "quote": "Google与Microsoft宣布合作，将通过Google Cloud提供推理服务。"
+          }
+        }
+      ],
+      "eventTimes": [],
+      "keyFacts": [
+        {
+          "value": "Google与Microsoft宣布合作，将通过Google Cloud提供推理服务。",
+          "normalizedValue": null,
+          "modality": "REPORTED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 43,
+            "quote": "Google与Microsoft宣布合作，将通过Google Cloud提供推理服务。"
+          }
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "articleId": 204,
+      "inputHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "status": "EXTRACTED",
+      "truncated": false,
+      "organizations": [
+        {
+          "value": "Meta",
+          "normalizedValue": "Meta",
+          "modality": "REPORTED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 4,
+            "quote": "Meta"
+          }
+        }
+      ],
+      "products": [
+        {
+          "value": "Llama 3.1 70B",
+          "normalizedValue": null,
+          "modality": "REPORTED",
+          "evidence": {
+            "field": "title",
+            "start": 6,
+            "end": 19,
+            "quote": "Llama 3.1 70B"
+          },
+          "attributes": {
+            "family": "Llama",
+            "version": "3.1",
+            "variant": "70B"
+          }
+        }
+      ],
+      "eventTypes": [
+        {
+          "value": "MODEL_RELEASE",
+          "normalizedValue": null,
+          "modality": "REPORTED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 20,
+            "quote": "Meta发布Llama 3.1 70B。"
+          }
+        }
+      ],
+      "eventTimes": [],
+      "keyFacts": [
+        {
+          "value": "Meta发布Llama 3.1 70B。",
+          "normalizedValue": null,
+          "modality": "REPORTED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 20,
+            "quote": "Meta发布Llama 3.1 70B。"
+          }
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "articleId": 205,
+      "inputHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "status": "EXTRACTED",
+      "truncated": false,
+      "organizations": [
+        {
+          "value": "OpenAI",
+          "normalizedValue": "OpenAI",
+          "modality": "NEGATED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 6,
+            "quote": "OpenAI"
+          }
+        }
+      ],
+      "products": [
+        {
+          "value": "GPT-7",
+          "normalizedValue": null,
+          "modality": "NEGATED",
+          "evidence": {
+            "field": "title",
+            "start": 9,
+            "end": 14,
+            "quote": "GPT-7"
+          },
+          "attributes": {
+            "family": "GPT",
+            "version": "7",
+            "variant": null
+          }
+        }
+      ],
+      "eventTypes": [
+        {
+          "value": "MODEL_RELEASE",
+          "normalizedValue": null,
+          "modality": "NEGATED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 17,
+            "quote": "OpenAI不发布GPT-7模型。"
+          }
+        }
+      ],
+      "eventTimes": [],
+      "keyFacts": [
+        {
+          "value": "OpenAI不发布GPT-7模型。",
+          "normalizedValue": null,
+          "modality": "NEGATED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 17,
+            "quote": "OpenAI不发布GPT-7模型。"
+          }
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "articleId": 206,
+      "inputHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "status": "EXTRACTED",
+      "truncated": false,
+      "organizations": [],
+      "products": [
+        {
+          "value": "GPT-4",
+          "normalizedValue": null,
+          "modality": "COMPARISON",
+          "evidence": {
+            "field": "title",
+            "start": 2,
+            "end": 7,
+            "quote": "GPT-4"
+          },
+          "attributes": {
+            "family": "GPT",
+            "version": "4",
+            "variant": null
+          }
+        },
+        {
+          "value": "GPT-4o",
+          "normalizedValue": null,
+          "modality": "REPORTED",
+          "evidence": {
+            "field": "title",
+            "start": 8,
+            "end": 14,
+            "quote": "GPT-4o"
+          },
+          "attributes": {
+            "family": "GPT",
+            "version": "4o",
+            "variant": null
+          }
+        }
+      ],
+      "eventTypes": [],
+      "eventTimes": [],
+      "keyFacts": [
+        {
+          "value": "相比GPT-4，GPT-4o支持实时语音。",
+          "normalizedValue": null,
+          "modality": "COMPARISON",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 21,
+            "quote": "相比GPT-4，GPT-4o支持实时语音。"
+          }
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "articleId": 207,
+      "inputHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "status": "EXTRACTED",
+      "truncated": false,
+      "organizations": [],
+      "products": [
+        {
+          "value": "Google Cloud",
+          "normalizedValue": null,
+          "modality": "PLANNED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 12,
+            "quote": "Google Cloud"
+          },
+          "attributes": {
+            "family": "Google Cloud",
+            "version": null,
+            "variant": null
+          }
+        }
+      ],
+      "eventTypes": [
+        {
+          "value": "CONFERENCE",
+          "normalizedValue": null,
+          "modality": "PLANNED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 29,
+            "quote": "Google Cloud峰会将于2027年1月14日举行。"
+          }
+        }
+      ],
+      "eventTimes": [
+        {
+          "value": "2027年1月14日",
+          "normalizedValue": "2027-01-14",
+          "modality": "PLANNED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 29,
+            "quote": "Google Cloud峰会将于2027年1月14日举行。"
+          }
+        }
+      ],
+      "keyFacts": [
+        {
+          "value": "Google Cloud峰会将于2027年1月14日举行。",
+          "normalizedValue": null,
+          "modality": "PLANNED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 29,
+            "quote": "Google Cloud峰会将于2027年1月14日举行。"
+          }
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "articleId": 208,
+      "inputHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "status": "EMPTY",
+      "truncated": false,
+      "organizations": [],
+      "products": [],
+      "eventTypes": [],
+      "eventTimes": [],
+      "keyFacts": [],
+      "warnings": [
+        "未发现受支持的明确字段，未知名称不会猜测。"
+      ]
+    },
+    {
+      "articleId": 209,
+      "inputHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "status": "EMPTY",
+      "truncated": false,
+      "organizations": [],
+      "products": [],
+      "eventTypes": [],
+      "eventTimes": [],
+      "keyFacts": [],
+      "warnings": [
+        "已跳过版权、导航、推广或指令式文本。",
+        "未发现受支持的明确字段，未知名称不会猜测。"
+      ]
+    },
+    {
+      "articleId": 210,
+      "inputHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "status": "EXTRACTED",
+      "truncated": false,
+      "organizations": [
+        {
+          "value": "Google",
+          "normalizedValue": "Google",
+          "modality": "REPORTED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 6,
+            "quote": "Google"
+          }
+        }
+      ],
+      "products": [
+        {
+          "value": "Gemini 2.5 Pro",
+          "normalizedValue": null,
+          "modality": "REPORTED",
+          "evidence": {
+            "field": "title",
+            "start": 7,
+            "end": 21,
+            "quote": "Gemini 2.5 Pro"
+          },
+          "attributes": {
+            "family": "Gemini",
+            "version": "2.5",
+            "variant": "Pro"
+          }
+        }
+      ],
+      "eventTypes": [
+        {
+          "value": "PRICING",
+          "normalizedValue": null,
+          "modality": "REPORTED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 51,
+            "quote": "Google把Gemini 2.5 Pro的输入价格从每百万token 1.50美元降至1.25美元。"
+          }
+        }
+      ],
+      "eventTimes": [],
+      "keyFacts": [
+        {
+          "value": "Google把Gemini 2.5 Pro的输入价格从每百万token 1.50美元降至1.25美元。",
+          "normalizedValue": null,
+          "modality": "REPORTED",
+          "evidence": {
+            "field": "title",
+            "start": 0,
+            "end": 51,
+            "quote": "Google把Gemini 2.5 Pro的输入价格从每百万token 1.50美元降至1.25美元。"
+          }
+        }
+      ],
+      "warnings": []
+    }
+  ]
+}

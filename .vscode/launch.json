@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "AI事件聚合后端（本地）",
+      "request": "launch",
+      "mainClass": "com.aievent.aggregation.AiEventAggregationApplication",
+      "projectName": "ai-event-aggregation-backend",
+      "cwd": "${workspaceFolder}/backend",
+      "envFile": "${workspaceFolder}/backend/.env",
+      "vmArgs": "-Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Dlogging.charset.console=UTF-8",
+      "console": "integratedTerminal"
+    }
+  ]
+}

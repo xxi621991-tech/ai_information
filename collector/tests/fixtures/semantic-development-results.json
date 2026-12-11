@@ -1,0 +1,191 @@
+{
+  "fixtureDescription": "人工构造开发集，仅用于工程调试，不是真实新闻标注集，不作为泛化准确率。",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "threshold": 0.84,
+  "seconds": 0.233,
+  "passed": 11,
+  "total": 12,
+  "results": [
+    {
+      "id": "cn-paraphrase",
+      "expectedSameEvent": true,
+      "merged": true,
+      "pass": true,
+      "cosine": 0.923451,
+      "guard": null,
+      "decision": {
+        "articleId": 2,
+        "matchedArticleId": 1,
+        "method": "semantic",
+        "score": 0.923451,
+        "reason": "语义相似度达到阈值，且时间、主体与动作检查通过"
+      }
+    },
+    {
+      "id": "cross-language-gemini",
+      "expectedSameEvent": true,
+      "merged": true,
+      "pass": true,
+      "cosine": 0.913243,
+      "guard": null,
+      "decision": {
+        "articleId": 2,
+        "matchedArticleId": 1,
+        "method": "semantic",
+        "score": 0.913243,
+        "reason": "语义相似度达到阈值，且时间、主体与动作检查通过"
+      }
+    },
+    {
+      "id": "cross-language-deepseek",
+      "expectedSameEvent": true,
+      "merged": true,
+      "pass": true,
+      "cosine": 0.923631,
+      "guard": null,
+      "decision": {
+        "articleId": 2,
+        "matchedArticleId": 1,
+        "method": "semantic",
+        "score": 0.923631,
+        "reason": "语义相似度达到阈值，且时间、主体与动作检查通过"
+      }
+    },
+    {
+      "id": "english-paraphrase",
+      "expectedSameEvent": true,
+      "merged": false,
+      "pass": false,
+      "cosine": 0.785599,
+      "guard": null,
+      "decision": {
+        "articleId": 2,
+        "matchedArticleId": null,
+        "method": "singleton",
+        "score": 0.0,
+        "reason": "保留独立事件，尚无满足全部约束的其他报道"
+      }
+    },
+    {
+      "id": "different-version",
+      "expectedSameEvent": false,
+      "merged": false,
+      "pass": true,
+      "cosine": 0.836119,
+      "guard": "标题产品版本或变体不同",
+      "decision": {
+        "articleId": 2,
+        "matchedArticleId": null,
+        "method": "singleton",
+        "score": 0.0,
+        "reason": "保留独立事件，尚无满足全部约束的其他报道"
+      }
+    },
+    {
+      "id": "different-variant",
+      "expectedSameEvent": false,
+      "merged": false,
+      "pass": true,
+      "cosine": 0.892383,
+      "guard": "标题产品版本或变体不同",
+      "decision": {
+        "articleId": 2,
+        "matchedArticleId": null,
+        "method": "singleton",
+        "score": 0.0,
+        "reason": "保留独立事件，尚无满足全部约束的其他报道"
+      }
+    },
+    {
+      "id": "different-action",
+      "expectedSameEvent": false,
+      "merged": false,
+      "pass": true,
+      "cosine": 0.683881,
+      "guard": "标题描述的事件动作不同",
+      "decision": {
+        "articleId": 2,
+        "matchedArticleId": null,
+        "method": "singleton",
+        "score": 0.0,
+        "reason": "保留独立事件，尚无满足全部约束的其他报道"
+      }
+    },
+    {
+      "id": "funding-versus-model",
+      "expectedSameEvent": false,
+      "merged": false,
+      "pass": true,
+      "cosine": 0.295201,
+      "guard": "标题描述的事件动作不同",
+      "decision": {
+        "articleId": 2,
+        "matchedArticleId": null,
+        "method": "singleton",
+        "score": 0.0,
+        "reason": "保留独立事件，尚无满足全部约束的其他报道"
+      }
+    },
+    {
+      "id": "distant-time",
+      "expectedSameEvent": false,
+      "merged": false,
+      "pass": true,
+      "cosine": 1.0,
+      "guard": "报道时间超过候选窗口",
+      "decision": {
+        "articleId": 2,
+        "matchedArticleId": null,
+        "method": "singleton",
+        "score": 0.0,
+        "reason": "保留独立事件，尚无满足全部约束的其他报道"
+      }
+    },
+    {
+      "id": "generic-digest",
+      "expectedSameEvent": false,
+      "merged": false,
+      "pass": true,
+      "cosine": 0.19082,
+      "guard": null,
+      "decision": {
+        "articleId": 2,
+        "matchedArticleId": null,
+        "method": "singleton",
+        "score": 0.0,
+        "reason": "保留独立事件，尚无满足全部约束的其他报道"
+      }
+    },
+    {
+      "id": "different-product",
+      "expectedSameEvent": false,
+      "merged": false,
+      "pass": true,
+      "cosine": 0.343774,
+      "guard": "标题产品主体不同",
+      "decision": {
+        "articleId": 2,
+        "matchedArticleId": null,
+        "method": "singleton",
+        "score": 0.0,
+        "reason": "保留独立事件，尚无满足全部约束的其他报道"
+      }
+    },
+    {
+      "id": "benchmark-versus-release",
+      "expectedSameEvent": false,
+      "merged": false,
+      "pass": true,
+      "cosine": 0.67423,
+      "guard": "标题描述的事件动作不同",
+      "decision": {
+        "articleId": 2,
+        "matchedArticleId": null,
+        "method": "singleton",
+        "score": 0.0,
+        "reason": "保留独立事件，尚无满足全部约束的其他报道"
+      }
+    }
+  ]
+}

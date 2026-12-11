@@ -1,0 +1,16 @@
+<script setup>
+// 管理员账号列表。
+// 修改启停状态后刷新对应记录，并将后端拒绝原因显示给管理员。
+import { ref, onBeforeUnmount } from 'vue'
+import PaginationBar from '../../components/PaginationBar.vue'
+import { usePagedResource } from '../../composables/usePagedResource'
+import { apiRequest, sessionUser } from '../../state/session'
+import { adminError, buildQuery } from '../../utils/admin'
+import { formatDateTime } from '../../utils/news'
+const email=ref(''), enabled=ref(''), busy=ref(false), notice=ref(''), confirmUser=ref(null)
+const {items,total,page,size,loading,error,load}=usePagedResource((page,size)=>'/api/admin/users?'+buildQuery({email:email.value,enabled:enabled.value,page,size}))
+let disposed=false
+onBeforeUnmount(()=>{disposed=true})
+async function setEnabled(user,value){busy.value=true;error.value='';notice.value='';try{await apiRequest('/api/admin/users/'+user.id,{method:'PATCH',body:JSON.stringify({enabled:value})});if(disposed)return;confirmUser.value=null;notice.value=value?'账号已启用。':'账号已停用，已有登录将失效。';await load()}catch(e){error.value=adminError(e)}finally{busy.value=false}}
+</script>
+<template><section><div class="admin-page-heading"><div><p class="admin-eyebrow">账号管理</p><h1>用户管理</h1><p>查看账号并调整使用状态；角色只读。</p></div></div><form class="admin-filter-bar" @submit.prevent="load(0)"><label>邮箱<input v-model="email" type="search" placeholder="按邮箱搜索" /></label><label>账号状态<select v-model="enabled"><option value="">全部状态</option><option value="true">已启用</option><option value="false">已停用</option></select></label><button class="register-btn" :disabled="loading || busy">查询用户</button></form><p v-if="error" class="admin-error" role="alert">{{error}}</p><p v-if="notice" class="admin-success" role="status">{{notice}}</p><div v-if="confirmUser" class="admin-confirm" role="alert"><p>确认停用 {{confirmUser.email}}？该账号将无法登录，已有登录也会失效。</p><button class="login-btn" :disabled="busy" @click="confirmUser=null">返回</button><button class="admin-danger-btn" :disabled="busy" @click="setEnabled(confirmUser,false)">确认停用</button></div><p id="users-scroll-hint" class="table-scroll-hint">表格内容较宽时，可左右滑动查看；键盘可聚焦表格区域后使用方向键。</p><div class="admin-card admin-table-wrap" role="region" tabindex="0" aria-label="用户列表，可横向滚动" aria-describedby="users-scroll-hint" :aria-busy="loading"><table class="admin-table"><thead><tr><th>邮箱</th><th>角色</th><th>状态</th><th>注册时间</th><th>操作</th></tr></thead><tbody><tr v-for="user in items" :key="user.id"><td>{{user.email}}<small v-if="user.id===sessionUser?.id">当前账号</small></td><td>{{user.role==='ADMIN'?'管理员':'用户'}}</td><td><span :class="['admin-badge',user.enabled?'positive':'muted']">{{user.enabled?'已启用':'已停用'}}</span></td><td>{{formatDateTime(user.createdAt)||'—'}}</td><td><button v-if="user.enabled" class="admin-text-btn danger" :disabled="busy || loading || user.id===sessionUser?.id" @click="confirmUser=user">停用</button><button v-else class="admin-text-btn" :disabled="busy || loading" @click="setEnabled(user,true)">启用</button></td></tr><tr v-if="!items.length"><td colspan="5" class="admin-table-empty">{{loading?'正在读取用户…':'没有匹配的用户'}}</td></tr></tbody></table></div><PaginationBar :page="page" :size="size" :total="total" :busy="loading || busy" @change="load"/></section></template>

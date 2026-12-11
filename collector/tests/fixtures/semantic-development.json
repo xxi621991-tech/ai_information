@@ -1,0 +1,153 @@
+{
+  "description": "人工构造开发集，仅用于工程调试，不是真实新闻标注集，不作为泛化准确率。",
+  "cases": [
+    {
+      "id": "cn-paraphrase",
+      "sameEvent": true,
+      "titles": [
+        "OpenAI发布GPT-4o，文字图像语音统一交互",
+        "GPT-4o正式亮相：OpenAI推出实时多模态模型"
+      ],
+      "summaries": [
+        "OpenAI推出GPT-4o模型，支持文本、图像和实时语音输入输出。",
+        "OpenAI发布GPT-4o，新模型能统一处理文字、图片与实时音频。"
+      ]
+    },
+    {
+      "id": "cross-language-gemini",
+      "sameEvent": true,
+      "titles": [
+        "谷歌发布Gemini 2.5 Pro推理模型",
+        "Google launches Gemini 2.5 Pro reasoning model"
+      ],
+      "summaries": [
+        "Google发布Gemini 2.5 Pro，提升复杂推理与编程能力。",
+        "Google introduced Gemini 2.5 Pro with improved reasoning and coding capabilities."
+      ]
+    },
+    {
+      "id": "cross-language-deepseek",
+      "sameEvent": true,
+      "titles": [
+        "DeepSeek-R1推理模型正式开源",
+        "DeepSeek releases its open-weight R1 reasoning model"
+      ],
+      "summaries": [
+        "DeepSeek发布R1推理模型，并开放模型权重，提升数学和代码推理能力。",
+        "DeepSeek launched R1, making the reasoning model weights available for math and coding tasks."
+      ]
+    },
+    {
+      "id": "english-paraphrase",
+      "sameEvent": true,
+      "titles": [
+        "Alibaba releases the Qwen3 model family",
+        "Qwen3 launches with open model weights from Alibaba"
+      ],
+      "summaries": [
+        "Alibaba introduced Qwen3, an open model family for reasoning and coding.",
+        "Alibaba launched the Qwen3 family with open weights for coding and reasoning."
+      ]
+    },
+    {
+      "id": "different-version",
+      "sameEvent": false,
+      "titles": [
+        "Google发布Gemini 2.5模型",
+        "Google发布Gemini 3.0模型"
+      ],
+      "summaries": [
+        "谷歌推出Gemini 2.5大模型。",
+        "谷歌推出Gemini 3.0大模型。"
+      ]
+    },
+    {
+      "id": "different-variant",
+      "sameEvent": false,
+      "titles": [
+        "OpenAI发布GPT-4o模型",
+        "OpenAI发布GPT-4o mini模型"
+      ],
+      "summaries": [
+        "GPT-4o全新多模态模型上线。",
+        "低成本GPT-4o mini模型上线。"
+      ]
+    },
+    {
+      "id": "different-action",
+      "sameEvent": false,
+      "titles": [
+        "GPT-4o模型正式发布",
+        "GPT-4o价格下调，API调用更便宜"
+      ],
+      "summaries": [
+        "OpenAI发布新的GPT-4o模型。",
+        "OpenAI宣布降低GPT-4o API调用价格。"
+      ]
+    },
+    {
+      "id": "funding-versus-model",
+      "sameEvent": false,
+      "titles": [
+        "Anthropic完成新一轮融资",
+        "Anthropic发布Claude 3.5 Sonnet模型"
+      ],
+      "summaries": [
+        "Anthropic融资用于扩大研发投入。",
+        "Anthropic推出Claude 3.5 Sonnet新模型。"
+      ]
+    },
+    {
+      "id": "distant-time",
+      "sameEvent": false,
+      "titles": [
+        "OpenAI发布GPT-4o模型",
+        "OpenAI发布GPT-4o模型"
+      ],
+      "summaries": [
+        "OpenAI推出GPT-4o多模态模型。",
+        "OpenAI推出GPT-4o多模态模型。"
+      ],
+      "dates": [
+        "2026-01-01T00:00:00Z",
+        "2026-11-20T00:00:00Z"
+      ]
+    },
+    {
+      "id": "generic-digest",
+      "sameEvent": false,
+      "titles": [
+        "每日AI资讯速递",
+        "每日AI资讯速递"
+      ],
+      "summaries": [
+        "英伟达发布新一代GPU，提升数据中心训练速度。",
+        "机器人公司完成融资，将扩大仓库机器人生产。"
+      ]
+    },
+    {
+      "id": "different-product",
+      "sameEvent": false,
+      "titles": [
+        "OpenAI releases Sora video model",
+        "OpenAI releases Whisper speech model"
+      ],
+      "summaries": [
+        "Sora can generate videos from text descriptions.",
+        "Whisper recognizes speech and transcribes audio."
+      ]
+    },
+    {
+      "id": "benchmark-versus-release",
+      "sameEvent": false,
+      "titles": [
+        "GPT-4o发布，支持实时语音",
+        "GPT-4o基准测试公布"
+      ],
+      "summaries": [
+        "OpenAI推出GPT-4o多模态模型。",
+        "研究团队测评GPT-4o数学与代码能力。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# CPU inference only; install separately from the collector's original requirements.
+onnxruntime==1.32.0
+tokenizers==0.23.3
+numpy==2.3.5

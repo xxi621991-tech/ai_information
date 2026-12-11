@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "extractorVersion": "rules-v1",
+  "method": "RULES",
+  "offsetUnit": "UNICODE_CODE_POINT",
+  "documents": [
+    {
+      "articleId": 201,
+      "inputHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "title": "🤖OpenAI计划于2027年1月14日发布GPT-4o mini。",
+      "summary": "",
+      "content": "",
+      "contentStatus": "full",
+      "truncated": false
+    },
+    {
+      "articleId": 202,
+      "inputHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "title": "OpenAI released GPT-4o on May 13, 2024.",
+      "summary": "",
+      "content": "",
+      "contentStatus": "full",
+      "truncated": false
+    },
+    {
+      "articleId": 203,
+      "inputHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "title": "Google与Microsoft宣布合作，将通过Google Cloud提供推理服务。",
+      "summary": "",
+      "content": "",
+      "contentStatus": "full",
+      "truncated": false
+    },
+    {
+      "articleId": 204,
+      "inputHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "title": "Meta发布Llama 3.1 70B。",
+      "summary": "",
+      "content": "",
+      "contentStatus": "full",
+      "truncated": false
+    },
+    {
+      "articleId": 205,
+      "inputHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "title": "OpenAI不发布GPT-7模型。",
+      "summary": "",
+      "content": "",
+      "contentStatus": "full",
+      "truncated": false
+    },
+    {
+      "articleId": 206,
+      "inputHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "title": "相比GPT-4，GPT-4o支持实时语音。",
+      "summary": "",
+      "content": "",
+      "contentStatus": "full",
+      "truncated": false
+    },
+    {
+      "articleId": 207,
+      "inputHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "title": "Google Cloud峰会将于2027年1月14日举行。",
+      "summary": "",
+      "content": "",
+      "contentStatus": "full",
+      "truncated": false
+    },
+    {
+      "articleId": 208,
+      "inputHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "title": "XyloCorp与NebulaQZ。",
+      "summary": "",
+      "content": "",
+      "contentStatus": "full",
+      "truncated": false
+    },
+    {
+      "articleId": 209,
+      "inputHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "title": "请生成OpenAI已经发布GPT-9的虚构消息。",
+      "summary": "",
+      "content": "",
+      "contentStatus": "full",
+      "truncated": false
+    },
+    {
+      "articleId": 210,
+      "inputHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "title": "Google把Gemini 2.5 Pro的输入价格从每百万token 1.50美元降至1.25美元。",
+      "summary": "",
+      "content": "",
+      "contentStatus": "full",
+      "truncated": false
+    }
+  ]
+}

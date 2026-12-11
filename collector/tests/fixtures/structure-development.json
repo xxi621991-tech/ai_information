@@ -1,0 +1,50 @@
+{
+  "description": "十篇人工构造开发样本；不是实际新闻、不是总体NER准确率实验；inputHash仅为测试占位。",
+  "cases": [
+    {
+      "name": "planned-emoji",
+      "articleId": 201
+    },
+    {
+      "name": "reported-english",
+      "articleId": 202
+    },
+    {
+      "name": "partnership",
+      "articleId": 203
+    },
+    {
+      "name": "version-binding",
+      "articleId": 204
+    },
+    {
+      "name": "explicit-denial",
+      "articleId": 205
+    },
+    {
+      "name": "comparison",
+      "articleId": 206
+    },
+    {
+      "name": "conference",
+      "articleId": 207
+    },
+    {
+      "name": "unknown",
+      "articleId": 208
+    },
+    {
+      "name": "instruction",
+      "articleId": 209
+    },
+    {
+      "name": "pricing-decimals",
+      "articleId": 210
+    }
+  ],
+  "checks": {
+    "cliExitCode": 0,
+    "resultCount": 10,
+    "allEvidenceReplays": true
+  }
+}

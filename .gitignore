@@ -1,0 +1,11 @@
+# 本地依赖、数据库、构建产物和凭证
+backend/target/
+backend/data/
+collector/.venv/
+collector/__pycache__/
+collector/tests/__pycache__/
+frontend/node_modules/
+frontend/dist/
+.env
+.env.*
+!.env.example
